@@ -28,7 +28,7 @@ flask = "^2.3.2"
 pillow = "^11.0.0"
 # Temporarily pin pulsar-client to 3.5.0 to avoid missing 3.6.0 dependencies.
 pulsar-client = "3.5.0"
-pytest = "^8.3.4"
+pytest = "^9.0.3"
 google-genai = "^1.10.0"
 google-generativeai = "^0.8.4"
 setuptools = "^78.1.0"
