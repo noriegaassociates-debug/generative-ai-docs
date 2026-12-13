@@ -25,7 +25,7 @@ pyyaml = "^6.0.1"
 numpy = "^1.26.4"
 tqdm = "^4.66.2"
 flask = "^2.3.2"
-pillow = "^11.0.0"
+pillow = "^13.0.0"
 # Temporarily pin pulsar-client to 3.5.0 to avoid missing 3.6.0 dependencies.
 pulsar-client = "3.5.0"
 pytest = "^8.3.4"
